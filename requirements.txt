@@ -1,0 +1,5 @@
+torch
+torchvision
+Pillow
+keras==3.16.0
+numpy

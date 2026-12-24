@@ -1,0 +1,55 @@
+{
+  "class_indices": {
+    "battery": 0,
+    "biological": 1,
+    "cardboard": 2,
+    "clothes": 3,
+    "glass": 4,
+    "metal": 5,
+    "paper": 6,
+    "plastic": 7,
+    "shoes": 8,
+    "trash": 9
+  },
+  "class_names": [
+    "battery",
+    "biological",
+    "cardboard",
+    "clothes",
+    "glass",
+    "metal",
+    "paper",
+    "plastic",
+    "shoes",
+    "trash"
+  ],
+  "num_classes": 10,
+  "recyclability": {
+    "metal": "GERI DONUSUMLEBILIR",
+    "glass": "GERI DONUSUMLEBILIR",
+    "paper": "GERI DONUSUMLEBILIR",
+    "cardboard": "GERI DONUSUMLEBILIR",
+    "plastic": "GERI DONUSUMLEBILIR",
+    "clothes": "YENIDEN KULLANILIR",
+    "shoes": "YENIDEN KULLANILIR",
+    "biological": "KOMPOSTLANABILIR",
+    "battery": "OZEL ATIK",
+    "trash": "GERI DONUSUMSUZ"
+  },
+  "class_names_tr": {
+    "metal": "Metal",
+    "glass": "Cam",
+    "paper": "Kagit",
+    "cardboard": "Karton",
+    "plastic": "Plastik",
+    "clothes": "Kiyafet",
+    "shoes": "Ayakkabi",
+    "biological": "Organik",
+    "battery": "Pil/Batarya",
+    "trash": "Cop"
+  },
+  "img_size": [
+    224,
+    224
+  ]
+}

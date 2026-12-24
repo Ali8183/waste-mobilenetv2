@@ -1,0 +1,62 @@
+[
+  {
+    "image": "kagit.png",
+    "top3": [
+      {
+        "class": "metal",
+        "label": "Metal",
+        "confidence": 0.7252562046051025
+      },
+      {
+        "class": "glass",
+        "label": "Cam",
+        "confidence": 0.1106254905462265
+      },
+      {
+        "class": "plastic",
+        "label": "Plastik",
+        "confidence": 0.07379303127527237
+      }
+    ]
+  },
+  {
+    "image": "metal.jpg",
+    "top3": [
+      {
+        "class": "clothes",
+        "label": "Kiyafet",
+        "confidence": 0.766757607460022
+      },
+      {
+        "class": "paper",
+        "label": "Kagit",
+        "confidence": 0.08717723190784454
+      },
+      {
+        "class": "trash",
+        "label": "Cop",
+        "confidence": 0.05809209868311882
+      }
+    ]
+  },
+  {
+    "image": "plastik.jpg",
+    "top3": [
+      {
+        "class": "glass",
+        "label": "Cam",
+        "confidence": 0.8387518525123596
+      },
+      {
+        "class": "plastic",
+        "label": "Plastik",
+        "confidence": 0.15961585938930511
+      },
+      {
+        "class": "paper",
+        "label": "Kagit",
+        "confidence": 0.0009558391175232828
+      }
+    ]
+  }
+]
